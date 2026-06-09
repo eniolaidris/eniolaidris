@@ -1,4 +1,4 @@
-                                              👨‍💻 Idris O. Eniola
+                                               Idris O. Eniola
 
                                               ✨ 𝑷𝒐𝒓𝒕𝒇𝒐𝒍𝒊𝒐 𝑴𝒊𝒔𝒔𝒊𝒐𝒏 ✨
 
@@ -8,13 +8,13 @@
 
 *Through these projects, I am:*
 
-* *🛡️ Building practical cybersecurity engineering skills*
-* *🔍 Performing network enumeration and vulnerability assessments*
-* *⚙️ Learning Linux system administration and server hardening*
-* *🌐 Designing and securing homelab network environments*
-* *📊 Developing SOC monitoring and SIEM experience*
-* *🧠 Improving troubleshooting and analytical thinking*
-* *💼 Creating an employer-ready portfolio with verifiable proof of work*
+* * Building practical cybersecurity engineering skills*
+* * Performing network enumeration and vulnerability assessments*
+* * Learning Linux system administration and server hardening*
+* * Designing and securing homelab network environments*
+* * Developing SOC monitoring and SIEM experience*
+* * Improving troubleshooting and analytical thinking*
+* * Creating an employer-ready portfolio with verifiable proof of work*
 
 *I use this repository to document:*
 
@@ -38,7 +38,7 @@
 
 ---
 
-# 🛡️ Cybersecurity | 🏠 Homelab | 📡 SOC Analyst | 🔐 IAM Engineer
+#  Cybersecurity |  Homelab |  SOC Analyst |  IAM Engineer
 
 ---
 
@@ -67,7 +67,7 @@
 
 ---
 
-## 🏆 Education & Certifications
+##  Education & Certifications
 
 | Qualification / Certification                     | Status         | Institution / Provider          | Focus Area                                      | Proof                                                                |
 | ------------------------------------------------- | -------------- | ------------------------------- | ----------------------------------------------- | -------------------------------------------------------------------- |
@@ -90,7 +90,7 @@
 
 ---
 
-# 📊 Skills Matrix
+#  Skills Matrix
 
 | Skill                       | Level                 |
 | --------------------------- | --------------------- |
@@ -105,7 +105,7 @@
 
 ---
 
-# 🧰 Tools & Technologies
+#  Tools & Technologies
 
 ## Networking
 
@@ -136,7 +136,7 @@
 
 ---
 
-# 📸 Planned Documentation
+#  Planned Documentation
 
 Each project will include:
 
@@ -151,7 +151,7 @@ Each project will include:
 
 ---
 
-# 🎯 Career Goals
+#  Career Goals
 
 This homelab is being built to prepare for opportunities in:
 
@@ -164,7 +164,7 @@ This homelab is being built to prepare for opportunities in:
 
 ---
 
-# 📈 Current Learning Focus
+#  Current Learning Focus
 
 * Network enumeration
 * Linux administration
@@ -176,7 +176,7 @@ This homelab is being built to prepare for opportunities in:
 
 ---
 
-# 🚀 Future Expansion Plans
+#  Future Expansion Plans
 
 * Docker containers
 * Kali Linux VM
@@ -189,7 +189,7 @@ This homelab is being built to prepare for opportunities in:
 
 ---
 
-# 📝 Notes
+#  Notes
 
 This repository is continuously updated as I complete new projects, improve security configurations, and expand my cybersecurity homelab environment.
 
@@ -197,7 +197,7 @@ Every finding and remediation is documented to reflect real-world cybersecurity 
 
 ---
 
-# 📬 Contact
+#  Contact
 
 ## GitHub
 
@@ -209,7 +209,7 @@ Every finding and remediation is documented to reflect real-world cybersecurity 
 
 ---
 
-# ⭐ Repository Goals
+#  Repository Goals
 
 This repository aims to:
 
